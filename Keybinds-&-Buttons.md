@@ -13,6 +13,6 @@ There are two main buttons that open menus related to the plugin. These will ope
 
 Firstly, there is a button marked with the BeatLeader icon located in the song info screen, right next to the contributor and revert button. This will open a menu where you can load or create a review file if one isn't loaded, and will show you information and options for the currently opened review file if one is. These are options like saving, deleting and exporting, as well as auto-check buttons.
 
-Secondly, there is a button in the plugins (`tab`) menu in the map editor. This button will open a menu where you can view all comments, turn on and off outlines and timeline markers, as well as export all comments of this difficulty and view/edit the overall comment.
+Secondly, there is another button marked with the BeatLeader icon in the plugins (`tab`) menu in the map editor. This button will open a menu where you can view all comments, turn on and off outlines and timeline markers, as well as export all comments of this difficulty and view/edit the overall comment.
 
 In addition, there is also a menu with some buttons like saving and auto-checking in the escape menu of the editor if a review file was loaded from the song info menu.
