@@ -1,8 +1,9 @@
-# Configuration Filfe
+# Configuration File
 Below are descriptions for every variable that is configurable via the configuration file stored in the `Plugins` folder of CM. The file is called `AutoModderConf.json`. Modifying these variables can help you set up AutoModder's auto-checker features for your needs.
 
 If you find an additional variable you would like to be able to change via the config file, feel free to suggest this to us or open a PR.
 
+## Variable descriptions
 |Variable|Default|Description|
 |---|---|---|
 |MaxChar|30|The maximum allowed character for creator field and difficulty label.|
