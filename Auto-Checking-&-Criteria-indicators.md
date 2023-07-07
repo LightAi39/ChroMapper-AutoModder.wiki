@@ -86,7 +86,8 @@ R2A - Find the average precision of slider in the map. Warn the user if slider a
 > TODO: Sliders degree calculation need to be done properly from scratch and add configuration.
 
 **Fused Object**  
-R3A-R5D - Detect if objects are too close of eachother. Configurable.
+R3A - Detect if objects are too close of each other. Configurable.
+R5D - Detect if bombs are too close of each other. Configurable.
 > TODO: Need better threshold that also use NJS in the calculation.
 
 **Wall**  
@@ -133,7 +134,7 @@ R5B - Detect if bombs are well lit.
 R3C - Detect parallel notes.
 
 **Prolonged Swing**  
-R2A - Detect long duration chains. Configurable.  
+R2A - Detect long duration chains.
 R2A - Detect chain links spam.  
 R2A - Detect Dots spam.  
 R2A - Detect Pauls.
