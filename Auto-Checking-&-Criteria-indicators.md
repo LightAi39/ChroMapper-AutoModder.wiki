@@ -6,6 +6,19 @@ In the [AutoModder menu](https://github.com/LightAi39/ChroMapper-AutoModder/wiki
 
 The other way to auto-check a difficulty is in the [escape menu overlay](https://github.com/LightAi39/ChroMapper-AutoModder/wiki/Menus#esc-menu-overlay) when inside the editor. There you will find another `Auto-Check` button.
 
+# Map Analytics information
+|Name|Description|
+|---|---|
+|Difficulty|BeatLeader pass rating|
+|Tech|BeatLeader tech rating|
+|eBPM|Peak effective bpm|
+|SPS|Swings per second|
+|Linear|Percentage on how linear a map is|
+|Bomb Reset|Percentage on how many bomb reset there is in a map compared to swing|
+|Slider|Percentage on how many sliders there is compared to swing|
+|Crouch|Amount of crouch wall in the map|
+|Left/Right|Percentage between left and right hand swings|
+
 # Criteria indicators
 The criteria indicators can be found on the [AutoModder menu](https://github.com/LightAi39/ChroMapper-AutoModder/wiki/Menus#review-details-menu) in Song Info and on the [escape menu overlay](https://github.com/LightAi39/ChroMapper-AutoModder/wiki/Menus#esc-menu-overlay) when inside the editor.
 
