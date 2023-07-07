@@ -33,7 +33,7 @@ These indicators show the name of the criteria, the status of the criteria, and 
 ## What isn't detected & Limitations
 - Timing & BPM cannot be detected or checked.
 - V3 Lights are not detected.
-- Angle change of chains and sliders can currently still be buggy.
+- Angle change of chains and sliders can currently still be buggy. Squish isn't taken into consideration.
 
 ## Detailed overview of detection
 Below is a detailed overview of the criteria that is checked, what exactly is being checked for, and if there are any TODO's. Feel free to PR a solution for any of these TODO's.
@@ -118,8 +118,9 @@ R2D - Detect if chains are part of the first 16 notes.
 R2D - Detect if chains have reverse direction.  
 R2D - Detect spacing between links.  
 R2D - Detect how far chains reach outside of grid.  
-R2D - Detect chains angle.  
-> TODO: Most of this is a mess that need to be coded correctly.
+R2D - Detect chains angle.
+R2D - Detect chains duration. 
+> TODO: Most of this is a mess that need to be coded correctly. Also need to add squish.
 
 **Parity**  
 - Use JoshaParity to analyze parity.  
