@@ -17,8 +17,8 @@ These indicators show the name of the criteria, the status of the criteria, and 
 
 # Detailed auto-checking information
 
-## What is detected & Limitations
-
+## What isn't detected & Limitations
+- Timing & BPM cannot be detected or checked.
 
 ## Detailed overview of detection
 Below is a detailed overview of the criteria that is checked, what exactly is being checked for, and if there are any TODO's. Feel free to PR a solution for any of these TODO's.
