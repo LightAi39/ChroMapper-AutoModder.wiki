@@ -20,3 +20,8 @@ Similar to saving a file, you can do so in the [AutoModder menu](https://github.
 
 ## Using backups
 Backups are saved every time the review file is unloaded, this includes unexpectedly closing the editor whenever it was possible to save. The files are saved with the same naming convention as normal files, with `BACKUP` appended to their name. These files will never be loaded via the `Autoselect file` button, so they should be loaded via the `Select file` button manually.
+
+# Exporting to text
+You can export the comments to text with this plugin. There are buttons for exporting every difficulties' comments as well as the song info comments on the AutoModder menu on the Song Info screen, as well as an export button in the plugins (`tab`) menu in-editor.
+
+The comments get copied to your clipboard so they are ready to paste into Discord.
