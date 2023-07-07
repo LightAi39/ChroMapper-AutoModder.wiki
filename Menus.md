@@ -11,6 +11,8 @@ When a file is currently loaded, this menu will display instead of the file crea
 Below that there are indicators for every criteria as well as a button to manually change the status of these criteria.  
 Over every difficulty that was created for the `Standard` characteristic, there will be another indicator that displays the highest status for the difficulty criteria for that diff, as well as a button to run the auto-checker on that difficulty. These buttons only get created for the `Standard` characteristic, and always display, regardless of the characteristic tab selected!
 
+***
+
 # Editor Menus
 
 ## Esc menu overlay
