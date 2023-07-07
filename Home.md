@@ -6,7 +6,7 @@
 # Plugin not loading in ChroMapper
 Are you on the dev version? You can check this and change this by going to Options -> Experimental Tab and checking Release Channel. If it is not set to Dev, change it to that. Then Close CM and Relaunch via CML.exe
 
-Do you have multiple installations of chromapper and did you put the plugins in an older installation? If `chromapper.exe` has not been updated in a long time it is likely an old installation that is not ran when you open via `CML.exe`.
+Do you have multiple installations of chromapper and did you put the plugins in an older installation? If `chromapper.exe` has been last modified a long time ago it is likely an old installation that is not ran when you open via `CML.exe`.
 
 # Suggestions, questions or issues
 Please feel free to create a post in the [BeatLeader Discord](https://discord.gg/2RG5YVqtG6) under the AutoModder forum if you have any suggestions, questions, or if you encountered an issue. You are also welcome to open an Issue or PR, but using Discord will likely get a faster response.
