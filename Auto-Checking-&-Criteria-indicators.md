@@ -1,11 +1,18 @@
 # How to run auto-check on Song Info
-
+In the [AutoModder menu](https://github.com/LightAi39/ChroMapper-AutoModder/wiki/Menus#review-details-menu) in Song Info, there is a button called `Auto Check Song Info`, which will automatically check the points listed below the button for any issues.
 
 # How to run auto-check on a difficulty
+In the [AutoModder menu](https://github.com/LightAi39/ChroMapper-AutoModder/wiki/Menus#review-details-menu) in Song Info, there will be a button displayed over the difficulty called `Auto Check`. These are always for the `Standard` characteristic.
 
+The other way to auto-check a difficulty is in the [escape menu overlay](https://github.com/LightAi39/ChroMapper-AutoModder/wiki/Menus#esc-menu-overlay) when inside the editor. There you will find another `Auto-Check` button.
 
 # Criteria indicators
+The criteria indicators can be found on the [AutoModder menu](https://github.com/LightAi39/ChroMapper-AutoModder/wiki/Menus#review-details-menu) in Song Info and on the [escape menu overlay](https://github.com/LightAi39/ChroMapper-AutoModder/wiki/Menus#esc-menu-overlay) when inside the editor.
 
+These indicators show the name of the criteria, the status of the criteria, and a button for manually changing the status of the criteria. When the status indicator is green, there are no issues found related to that criteria. When possible issues/warnings were found it is yellow, and if any issues were found it is red.
+
+
+***
 
 
 # Detailed auto-checking information
