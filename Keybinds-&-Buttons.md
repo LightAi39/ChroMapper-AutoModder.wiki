@@ -3,8 +3,8 @@ Below are the keybinds for this plugin. They are not changeable but if you have 
 
 |Keybind|Alternate|Action|
 |---|---|---|
-|Ctrl G|Ctrl Space|Add a comment to the currently selected notes. (1 or multiple)|
-|Alt G|none|Open a comment in review mode for the currently selected note (1) if one exists.|
+|Ctrl+G|Ctrl+Space|Add a comment to the currently selected notes. (1 or multiple)|
+|Alt+G|none|Open a comment in review mode for the currently selected note (1) if one exists.|
 |f9|none|Mark the current selection as comment type `Unsure` with an empty message. (useful for quickly noting timing issues)|
 |f10|none|Mark the current selection as comment type `Issue` with an empty message. (useful for quickly noting timing issues)|
 
