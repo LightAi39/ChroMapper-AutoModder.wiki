@@ -28,3 +28,10 @@ First, open a comment by following the information above. Then you can respond t
 
 ## Editing a comment
 First, open a comment by following the information above. Then you can click the `Edit comment` button to go to the edit dialogue. Here you can edit the comment and the type of comment.
+
+***
+
+# Suppressing a comment
+Suppressing a comment is useful for keeping track of comments you have already replied to, or want to ignore.
+
+Setting a comment to suppressed will change the outline to grey, and will also be included in the various text exports.
