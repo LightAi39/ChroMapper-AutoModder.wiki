@@ -32,6 +32,8 @@ These indicators show the name of the criteria, the status of the criteria, and 
 
 ## What isn't detected & Limitations
 - Timing & BPM cannot be detected or checked.
+- V3 Lights are not detected.
+- Angle change of chains and sliders can currently still be buggy.
 
 ## Detailed overview of detection
 Below is a detailed overview of the criteria that is checked, what exactly is being checked for, and if there are any TODO's. Feel free to PR a solution for any of these TODO's.
