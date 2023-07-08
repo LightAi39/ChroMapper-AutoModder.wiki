@@ -138,7 +138,7 @@ R2B-R5E - Detect vision blocked notes and bombs under and above specific thresho
 R2B-R5E - Detect outer lane exception. Configurable.  
 R2B - Detect bottom layer exception. Configurable.  
 R2B - Detect note pattern exception. Configurable.  
-> TODO: Implement bombs pattern detection. Implement VB exception if there's no movement required. Implement chains VB. Implement crouch wall VB.
+> TODO: Implement bombs pattern detection. Implement chain links VB. Implement crouch wall VB.
 
 **Light**  
 R6A - Detect if map has any light.  
@@ -158,13 +158,14 @@ R2A - Detect Pauls.
 
 **Swing Path**  
 R3E-R5A - Detect if objects block the swing path of other objects.
-> TODO: I implemented this from Kival Evan map check, but this could definitely use some work. I probably messed up something.
+ - Detect Badcut double.
+> TODO: I implemented this from Kival Evan map check, but this could definitely use some work.
 
 **Hitbox**  
 R3G - Detect if inline are too close for the current BPM/NJS/etc.  
 R3G - Detect hitbox staircase.  
 R3G - Detect reverse hitbox staircase.
-> TODO: I implemented this from Kival Evan map check, but this could definitely use some work. I probably messed up something.
+> TODO: I implemented this from Kival Evan map check, but this could definitely use some work.
 
 **Handclap**  
 R3D - Detect adjacent handclap pattern.  
