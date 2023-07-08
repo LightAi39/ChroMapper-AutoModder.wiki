@@ -10,8 +10,7 @@ If you find an additional variable you would like to be able to change via the c
 |HotStartDuration|1.33|In seconds, the minimum duration required between the start of the audio file and the first interactable object.|
 |ColdEndDuration|2|In seconds, the minimum duration required between the last interactable object and the end of the audio file.|
 |MinSongDuration|45|In seconds, the minimum duration required between the first note and last note.|
-|FusedObjectDuration|0.03|In seconds, the minimum duration required between objects.|
-|FusedBombDistance|0.5|In meters, the minimum required between bombs.|
+|FusedDistance|0.5|In meters, the minimum required between objects.|
 |AverageLightPerBeat|1|The average amount of light events required per beat.|
 |LightFadeDuration|1|In seconds, the duration of fade event for bombs detection.|
 |LightBombReactionTime|0.25|In seconds, the allowed reaction time for bombs detection when there's no light left.|
