@@ -18,7 +18,7 @@ If you find an additional variable you would like to be able to change via the c
 |ShortWallTrailDuration|0.25|In seconds, the maximum duration allowed for walls under minimum threshold in the middle lane if they are after a legal wall.|
 |MaximumDodgeWallPerSecond|3.5|The maximum amount of dodge walls allowed per second.|
 |SubjectiveDodgeWallPerSecond|2|The maximum amount of dodge walls allowed per second before a justification is required.|
-|MaxChainRotation|45|Maximum value for the chain rotation calculation.|
+|MaxChainRotation|30|Maximum value for the chain rotation calculation.|
 |ChainLinkVsAir|0.75|The amount of link to air ratio required for chains.|
 |VBMinBottomNoteTime|0.075|In seconds, the minimum time allowed for a note at bottom layer.|
 |VBMaxOuterNoteTime|0.15|In seconds, the maximum time allowed for a note to not be vision blocked in the outer lane.|
