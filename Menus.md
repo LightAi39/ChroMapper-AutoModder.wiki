@@ -27,4 +27,4 @@ Below that you can find the map analytics that were generated.
 ![image](https://github.com/LightAi39/ChroMapper-AutoModder/assets/66924896/4933fbc7-95a3-4842-8d7b-e573c6697230)
 In this menu you can copy the comments of only this difficulty to your clipboard, show all the comments in this difficulty, and edit the overall comment text.
 
-You can also toggle outlines and timeline markers in this menu, which will persist for the rest of the current ChroMapper instance, but will not save outside of that.
+You can also toggle outlines, timeline markers, and grid markers in this menu, which will persist for the rest of the current ChroMapper instance, but will not save outside of that.
