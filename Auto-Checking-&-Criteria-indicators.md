@@ -103,7 +103,6 @@ R2A - Find the average precision of slider in the map. Warn the user if slider a
 **Fused Object**  
 R3A - Detect if objects are too close of each other. Configurable.
 R5D - Detect if bombs are too close of each other. Configurable.
-> TODO: Need better threshold that also use NJS in the calculation.
 
 **Wall**  
 Y4A-R4B - Calculate dodge wall per seconds and warn the user if above threshold. Configurable.  
@@ -138,13 +137,14 @@ R2B-R5E - Detect vision blocked notes and bombs under and above specific thresho
 R2B-R5E - Detect outer lane exception. Configurable.  
 R2B - Detect bottom layer exception. Configurable.  
 R2B - Detect note pattern exception. Configurable.  
-> TODO: Implement bombs pattern detection. Implement chain links VB. Implement crouch wall VB.
+R2B - Detect if bombs are in sabers trajectory.
+> TODO: Implement bombs pattern detection. Implement chain links VB. Implement crouch wall VB. Add dot to sabers trajectory.
 
 **Light**  
 R6A - Detect if map has any light.  
 R6A - Calculate the average lights per beat and warn the user if the average is not high enough. Configurable.  
 R5B - Detect if bombs are well lit.
-> TODO: Make this better. Add Y6A warning if the map got too many spam/strobes/idk.
+> TODO: Make this better. Add Y6A warning if the map got too many spam/strobes/idk. Implement v3 lights check for bombs (currently skipped).
 
 **Loloppe**  
 R3C - Detect parallel notes.
@@ -169,6 +169,6 @@ R3G - Detect reverse hitbox staircase.
 
 **Handclap**  
 R3D - Detect adjacent handclap pattern.  
-R3D - Detect double that face towards eachother with similar spacing.  
-R3D - Detect wide crossover double.
+R3D - Detect double that face towards each other with similar spacing.  
+R3D - Detect wide crossover double.  
 > TODO: The wide stuff need to be coded properly.
