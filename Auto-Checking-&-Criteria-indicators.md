@@ -110,7 +110,6 @@ R4C - Detect walls that force the user to move outside of normal boundaries.
 R3B - Detect objects hidden behind walls.  
 R4E - Detect walls with short duration in the middle two lanes and trail duration. Configurable.  
 R4D - Detect negative walls.  
-> TODO: Dodge wall calc need to be done properly.
 
 **Chain**  
 R2D - Detect if chains are part of the first 16 notes.  
@@ -119,7 +118,6 @@ R2D - Detect spacing between links.
 R2D - Detect how far chains reach outside of grid.  
 R2D - Detect chains angle.
 R2D - Detect chains duration. 
-> TODO: Most of this is a mess that need to be coded correctly. Also need to add squish.
 
 **Parity**  
 - Use JoshaParity to analyze parity.  
@@ -129,7 +127,7 @@ R2C - Detect parity error.
 - Debug mode for even more data.
 
 **Timing**  
-R1D - Nothing yet.  
+- Automatic detection of unusual precision.
 > TODO: Implement something. Could be a very strict onset detection or something similar.
 
 **Vision Block**  
@@ -158,8 +156,8 @@ R2A - Detect Pauls.
 
 **Swing Path**  
 R3E-R5A - Detect if objects block the swing path of other objects.
- - Detect Badcut double.
-> TODO: I implemented this from Kival Evan map check, but this could definitely use some work.
+- Detect Badcut double.
+> TODO: Need some polishing.
 
 **Hitbox**  
 R3G - Detect if inline are too close for the current BPM/NJS/etc.  
